@@ -1,0 +1,1 @@
+# DATA606-Lab6-Inference-for-Categorical-Data
